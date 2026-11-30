@@ -165,7 +165,7 @@ function App() {
     track.to('.quip', { opacity: 1, y: 0, duration: .32 }, 'letter')
       .to('.quip', { opacity: 0, y: -8, duration: .38 }, 18.97)
       .to('.visual', { '--lift': 1, duration: .85 }, 19.2)
-      .to('.letter', { opacity: 1, y: 0, duration: .65 }, 19.38)
+      .to('.letter', { opacity: 1, y: 0, duration: .49 }, 19.78)
   })
 
   function skip() {

@@ -141,16 +141,16 @@ h1 em { color: #f0c5b9; font-style: normal; }
 .site.letter .pearl-1 ellipse { animation: settle .52s 1.3s 1; }
 @keyframes settle { 40% { transform: translateX(1.4px); } 75% { transform: translateX(-.7px); } }
 .quip {
-  position: absolute; top: calc(50% + min(24vw, 98px)); left: 50%; translate: -50% 0;
-  width: min(85%, 26rem); margin: 0; text-align: center;
+  position: absolute; top: calc(50% + min(24vw, 98px)); inset-inline: 0;
+  width: min(85%, 26rem); margin: 0 auto; text-align: center;
   font: 500 clamp(1.25rem, 6vw, 1.8rem)/1.15 var(--serif);
   opacity: 0; transform: translateY(8px); pointer-events: none;
 }
 article.letter {
   position: absolute;
   top: calc(var(--landing) + clamp(39px, 11vw, 55px));
-  left: 50%;
-  translate: -50% 0;
+  inset-inline: 0;
+  margin-inline: auto;
   width: min(calc(100% - 56px), 28rem);
   text-align: center;
   padding-bottom: max(2.7rem, calc(env(safe-area-inset-bottom) + 1.75rem));
@@ -160,7 +160,7 @@ article.letter {
 }
 .site.letter article, .site.secret article {
   opacity: 1; transform: none; pointer-events: auto;
-  position: relative; top: auto; left: auto; translate: none;
+  position: relative; top: auto;
   margin: calc(var(--landing) + clamp(39px, 11vw, 55px) - max(1.45rem, calc(env(safe-area-inset-top) + .65rem)) - 48px) auto 0;
 }
 .letter-rule { width: 51px; height: 1px; margin: 0 auto 1.25rem; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
